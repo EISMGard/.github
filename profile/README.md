@@ -2,7 +2,7 @@
 
 ## Fractional cybersecurity and AI leadership
 
-EISMGard helps growing companies with their security initiatives and put AI to work. We work directly with your executives and engineers, from choosing priorities to implementing the first changes.
+EISMGard helps growing companies with their security initiatives and putting AI to work. We work directly with your executives and engineers, from choosing priorities to implementing the first changes.
 
 **[Fractional CISO](https://www.eismgard.com/#services)** — Prepare for SOC 2, review who has access to critical systems, and give your board a clear picture of security risks and who owns each fix.
 
