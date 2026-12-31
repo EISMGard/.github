@@ -1,9 +1,18 @@
-<div id="header" align="center">
-  <img src="https://avatars.githubusercontent.com/u/78101111?s=200&v=4" />
-  <p>Welcome to the EISMGard GitHub Page!</p>
-  <p>Check out our completely FREE (and Open Source) tools like our <a href="https://github.com/EISMGard/github-audit-tool">GitHub Audit Tool</a> with this many stars:
-    <br><img src="https://img.shields.io/github/stars/EISMGard/github-audit-tool"/><p>
-  <p>Or perhaps you are looking for our <a href="https://github.com/EISMGard/github-enterprise-license-alert">GitHub Enterprise License Alert</a> ⚠️ that integrates with Slack? Also completely FREE and Open Source!</p>
-  <p>Subscribe now for access to all our other amazing private repos, with continuous access and updates! The software is all open source that your company can clone and keep FOR. EVER. FOR. EVER. FOR. EVER! Unsubscribe at any time, and still keep the code. To find out more, please visit our website below.</p>
-  <a href="https://eismgard.com#products">EISMGard</a>
+[![EISMGard — Adopt AI faster. Protect what matters.](./header.png)](https://www.eismgard.com/)
 
+## Fractional cybersecurity and AI leadership
+
+EISMGard helps growing companies pass customer security reviews and put AI to work. We work directly with your executives and engineers, from choosing priorities to implementing the first changes.
+
+**[Fractional CISO](https://www.eismgard.com/#services)** — Prepare for SOC 2, review who has access to critical systems, and give your board a clear picture of security risks and who owns each fix.
+
+**[Fractional Chief AI Officer](https://www.eismgard.com/#ai)** — Choose a workflow worth automating, build a pilot with your team, and measure time saved after human review and corrections.
+
+For example, an AI assistant can draft answers to a customer security questionnaire using approved policies. Each answer cites its source, and a reviewer checks the evidence before anything goes to the customer.
+
+## GitHub tools
+
+- **[GitHub Org Audit Tool](https://github.com/EISMGard/github-audit-tool)** lists repositories, teams, users, and their access rights so you can review permissions.
+- **[GitHub Enterprise License Alert](https://github.com/EISMGard/github-enterprise-license-alert)** checks license usage on a schedule and warns you as you approach your seat limit.
+
+**[Request a consultation](https://www.eismgard.com/#contact)** · [LinkedIn](https://www.linkedin.com/company/eismgard/)
